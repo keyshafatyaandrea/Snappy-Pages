@@ -1,0 +1,65 @@
+/* Carousel banner */
+.banner-card {
+  width: 50%;
+  border: 2px solid #C11D1B;
+  background-color: white;
+  margin: auto;
+}
+
+/* Carousel buttons */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 50px;
+  height: 50px;
+  background-color: #C11D1B;
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.carousel-control-prev {
+  left: 10px;
+}
+
+.carousel-control-next {
+  right: 10px;
+}
+
+/* Popular Categories Section */
+.popular-categories-section {
+  background-color: #C11D1B;
+  padding: 3rem 0;
+}
+
+.popular-categories-section h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Category cards */
+.category-card {
+  background-color: white;
+  border: none;
+  box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+.banner-card-red {
+    width: 50%;
+    border: 2px solid #C11D1B;
+    background-color: #C11D1B; /* merah navbar */
+    margin: auto;
+}
+
+.banner-card-red .card-body {
+    color: white; /* teks tetap putih */
+}
+
+.carousel-item img {
+    height: 500px;       /* tinggi konsisten */
+    object-fit: cover;   /* biar proporsional, nggak ketarik */
+}
+

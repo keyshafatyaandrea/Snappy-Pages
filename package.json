@@ -1,0 +1,16 @@
+{
+    "$schema": "https://json.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite"
+    },
+    "dependencies": {
+        "axios": "^1.13.2",
+        "chart.js": "^4.5.1"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.1.17"
+    }
+}
